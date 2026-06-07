@@ -1,0 +1,500 @@
+/* Custom System System Properties */
+:root {
+    --main-color: rgb(165, 238, 9);
+    --bg-dark: rgb(2, 47, 68);
+    --border-light: 6px solid rgb(87, 128, 147);
+    --font-heading: 'Orbitron', sans-serif;
+    --font-mono: 'Share Tech Mono', monospace;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--bg-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Header Area */
+.container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1200px;
+    padding: 20px 0px;
+    color: white;
+    border-bottom: var(--border-light);
+}
+
+.container-header .devho {
+    color: var(--main-color);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+.container-header .nav-bar {
+    display: flex;
+    gap: 20px;
+}
+
+.container-header .nav-bar .list-navbar {
+    text-decoration: none;
+    color: white;
+    font-family: var(--font-mono);
+    border: 2px solid white;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.container-header .nav-bar .list-navbar:hover {
+    box-shadow: 4px 4px 0px 0px var(--main-color);
+    border-color: var(--main-color);
+    color: var(--main-color);
+}
+
+/* Main Layout Wrapper */
+.container-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    width: 100%;
+    padding-bottom: 60px;
+}
+
+/* Section One: Hero Grid */
+.section-one {
+    width: 90%;
+    max-width: 1200px;
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 30px;
+}
+
+.section-one-box-one {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+    background-color: rgb(252, 239, 231);
+    border: 2px solid #000;
+}
+
+.title-hero {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: rgb(0, 23, 32);
+    line-height: 1.1;
+    /* text-transform: uppercase; */
+}
+
+.section-one-box-one .box-two {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 2px solid rgb(7, 19, 25);
+    padding-top: 20px;
+    margin-top: 40px;
+    font-family: var(--font-mono);
+    font-weight: bold;
+    color: rgb(7, 19, 25);
+}
+
+/* Keynote Block Split layout */
+.section-one-box-two {
+    background-color: rgb(182, 233, 252);
+    display: grid;
+    grid-template-columns: 1fr 150px;
+    border: 2px solid #000;
+}
+
+.box-one-sec2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px;
+}
+
+.box-one-sec2 h1 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: #000;
+    margin-top: 5px;
+}
+
+.label-mono {
+    font-family: var(--font-mono);
+    color: #333;
+    font-weight: bold;
+}
+
+.subtitle-dev {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #444;
+}
+
+.talk-title {
+    font-weight: 700;
+    display: block;
+    font-size: 0.9rem;
+}
+
+.talk-details {
+    font-family: var(--font-mono);
+    display: block;
+    margin-top: 4px;
+}
+
+.btn-view {
+    display: inline-flex;
+    width: 140px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    font-family: var(--font-mono);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn-view:hover {
+    background-color: rgb(25, 40, 48);
+}
+
+.image-avatar {
+    background: #000;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.image-avatar .avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Section Two: Tracks */
+.section-two {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.title {
+    color: var(--main-color);
+    font-family: var(--font-mono);
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.container-card-sec-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.container-card-sec-2 .card-sec-2 {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px;
+    border: 2px solid white;
+    transition: all 0.2s ease;
+}
+
+.title-card {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.paragraphe {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: #ccc;
+}
+
+.container-card-sec-2 .card-sec-2:hover {
+    box-shadow: 4px 4px 0px 0px var(--main-color);
+    border-color: var(--main-color);
+}
+
+/* Section Three: Speakers */
+.section-three {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 90%;
+    max-width: 1200px;
+}
+
+.container-cards-sec-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.container-cards-sec-3 .box-card {
+    border: 1px solid var(--border-light);
+    background: rgba(255, 255, 255, 0.03);
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.box-image-sec-3 {
+    width: 100%;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.box-image-sec-3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.container-cards-sec-3 .box-card .para {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 15px;
+    flex-grow: 1;
+}
+
+.container-cards-sec-3 .box-card h2 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+
+.speaker-title {
+    font-size: 0.75rem;
+    color: #aaa;
+    font-family: var(--font-mono);
+}
+
+.container-cards-sec-3 .box-card .para-2 {
+    padding: 15px;
+    border-top: 1px solid var(--border-light);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* Section Four: Tickets Structure */
+.tickets {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.title-tickets {
+    color: var(--main-color);
+    font-family: var(--font-mono);
+    font-size: 1.5rem;
+}
+
+.ticket {
+    background: #fec9c3;
+    width: 100%;
+    min-height: 140px;
+    display: flex;
+    flex-direction: row;
+    border: 2px solid #000;
+}
+
+.ticket-color1 { background-color: #ffe7bb; }
+.ticket-color2 { background-color: #bbd9ff; }
+.ticket-color3 { background-color: #ccc4fd; }
+
+.ticket-badge {
+    background: #001a23;
+    width: 45px;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fec9c3;
+    flex-shrink: 0;
+}
+
+.ticket-color1 .ticket-badge { color: #ffe7bb; }
+.ticket-color2 .ticket-badge { color: #bbd9ff; }
+.ticket-color3 .ticket-badge { color: #ccc4fd; }
+
+.ticket-badge span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 0.75rem;
+    font-family: var(--font-mono);
+    letter-spacing: 1px;
+}
+
+.ticket-main {
+    flex-grow: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    border-right: 2px dashed rgba(0,0,0,0.3);
+}
+
+.ticket-main h2 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: #000;
+}
+
+.ticket-para {
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.ticket-para-span {
+    color: #444;
+    font-family: var(--font-mono);
+}
+
+.ticket-main a {
+    text-decoration: underline;
+    color: #111;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.ticket-date {
+    padding: 20px;
+    width: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--font-mono);
+    color: #000;
+    flex-shrink: 0;
+}
+
+.head-hour {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.code-bar-container {
+    width: 60px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.code-bar {
+    width: 100%;
+    height: 100%;
+}
+
+.ticket-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.ticket-btn button {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 15px 30px;
+    font-family: var(--font-mono);
+    font-weight: bold;
+    box-shadow: 4px 4px 0px 0px white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ticket-btn button:hover {
+    border-color: var(--main-color);
+    color: var(--main-color);
+    box-shadow: 4px 4px 0px 0px var(--main-color);
+}
+
+/* 📱 High-Performance Responsive Queries */
+@media (max-width: 900px) {
+    .section-one {
+        grid-template-columns: 1fr;
+    }
+    .ticket {
+        flex-direction: column;
+    }
+    .ticket-badge {
+        width: 100%;
+        height: 35px;
+        padding: 0;
+    }
+    .ticket-badge span {
+        writing-mode: horizontal-tb;
+        transform: none;
+    }
+    .ticket-main {
+        border-right: none;
+        border-bottom: 2px dashed rgba(0,0,0,0.2);
+    }
+    .ticket-date {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 15px 20px;
+    }
+    .code-bar-container {
+        height: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    .container-header .nav-bar {
+        width: 100%;
+        justify-content: space-between;
+    }
+    .section-one-box-two {
+        grid-template-columns: 1fr;
+    }
+    .image-avatar {
+        display: none; /* Smoothly drops avatar container block on narrow displays */
+    }
+    .title-hero {
+        font-size: 1.8rem;
+    }
+}
